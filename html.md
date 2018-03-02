@@ -2,6 +2,7 @@
 
 ## Basic
 
+```
 <!DOCTYPE html>
 <html>
 <head>
@@ -14,6 +15,7 @@
     xxxxx
 </body>
 </html>
+```
 
 ## Form
 
